@@ -4,9 +4,7 @@ These are my planned projects. When one is finished, move it into the README ind
 
 | ID | Project | Category | Status |
 |---|---|---|---|
-| RHEL-001 | | | ⬜ Planned |
-| RHEL-002 | | | ⬜ Planned |
-| RHEL-003 | | | ⬜ Planned |
+| RHEL-001 | Fundamentals file server: users, groups, permissions, shared directories | Storage & File Services | ⬜ Planned |
 
 <!--
 Status key: ⬜ Planned · 🔄 In progress · ✅ Done
