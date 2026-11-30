@@ -24,15 +24,15 @@ Example row:
 | [RHEL-001](projects/RHEL-001-short-name.md) | Title of the project | ✅ Done |
 -->
 
-### 🔐 Category One
+### 🔐 Access & Security
 | ID | Project | Status |
 |---|---|---|
 
-### ⚙️ Category Two
+### 💾 Storage & File Services
 | ID | Project | Status |
 |---|---|---|
 
-### 🛡️ Category Three
+### ⚙️ Services & Automation
 | ID | Project | Status |
 |---|---|---|
 
