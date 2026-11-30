@@ -26,6 +26,7 @@ Example row:
 
 ### 💾 Storage & File Services
 | ID | Project | Status |
+
 | RHEL-001 | Fundamentals file server: users, groups, permissions, shared directories | 🔄 In progress |
 
 ➡️ For upcoming work, see [BACKLOG.md](BACKLOG.md). Each project uses [TEMPLATE.md](projects/TEMPLATE.md).
