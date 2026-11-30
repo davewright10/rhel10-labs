@@ -24,16 +24,8 @@ Example row:
 | [RHEL-001](projects/RHEL-001-short-name.md) | Title of the project | ✅ Done |
 -->
 
-### 🔐 Access & Security
-| ID | Project | Status |
-|---|---|---|
-
 ### 💾 Storage & File Services
 | ID | Project | Status |
-|---|---|---|
-
-### ⚙️ Services & Automation
-| ID | Project | Status |
-|---|---|---|
+| RHEL-001 | Fundamentals file server: users, groups, permissions, shared directories | 🔄 In progress |
 
 ➡️ For upcoming work, see [BACKLOG.md](BACKLOG.md). Each project uses [TEMPLATE.md](projects/TEMPLATE.md).
